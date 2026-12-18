@@ -1,0 +1,35 @@
+# === LISTA DE DICCIONARIOS ===
+clientes_db = [
+    {"nombre": "Ana", "edad": 25, "ciudad": "Madrid"},
+    {"nombre": "Carlos", "edad": 32, "ciudad": "Barcelona"},
+    {"nombre": "Maria", "edad": 17, "ciudad": "Madrid"},
+    {"nombre": "Pedro", "edad": 40, "ciudad": "Valenia"},
+]
+def mostrar_clientes (lista):
+    for c in lista:
+        print (f"{c['nombre']} - {c['edad']} años - {c['ciudad']}")
+        def obterner_ciudades (lista):
+            return list ({c["ciudad"] for c in list})
+        def contar_mayores (lista):
+            contador = 0
+            for c in lista:
+                if c["edad"] >= 18:
+                    contador += 1
+            return contador
+        def cliente_mas_joven (lista):
+            menor = lista [0]
+            for c in lista:
+                if c["edad"] < menor["edad"]:
+                    menor = c
+            return menor
+        def menu_busqueda (lista):
+            while True:
+                nombre = input ("buscar cliente (o 'salir'):")
+                if nombre.lower () == "salir":
+                    break
+                resultado = bscar_cliente (lista, nombre)
+                if resultado:
+                    print (resultado) 
+                else:
+                    print ("No encontado el cliente")
+                    
