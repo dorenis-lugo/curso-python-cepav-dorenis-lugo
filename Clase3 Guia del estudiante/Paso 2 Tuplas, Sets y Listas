@@ -1,7 +1,7 @@
 # === TUPLA, SET Y LISTA ===
-dias_semana = ("Lunes", "Martes", "Miércoles", "Jueves", "Viernes")
+dias_semana = ("Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo")
 for dia in dias_semana:
     print("Dia:", dia)
-if "Viernes" in dias_semana:
-    print("Viernes está entre los días")
+if "Domingo" in dias_semana:
+    print("Domingo está entre los días")
     
