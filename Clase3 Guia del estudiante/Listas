@@ -1,0 +1,10 @@
+# === LISTA ===
+clientes = ["Ana", "Carlos", "Maria", "Pedro", "Laura"]
+clientes.append ("Sofia")
+clientes.insert (2, "Jorge")
+clientes.pop ()
+clientes.remove ("Pedro")
+print ("clientes:", clientes)
+
+for c in clientes:
+    print (f"- {c.upper ()}")
