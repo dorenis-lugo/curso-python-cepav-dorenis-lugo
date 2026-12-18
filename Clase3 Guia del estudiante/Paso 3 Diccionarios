@@ -1,0 +1,17 @@
+# === DICCIONARIO ===
+cliente = { 
+    "nombre": "Ana Garcia",
+    "Edad": 28,
+    "Teléfono": ["123456" , "789012"],
+    "dirección": {"calle": "Av. Principal", "numero": 123, "ciudad": "Madrid"},
+}
+cliente ["activo"] = True
+cliente ["edad"] = 29
+
+for clave, valor in cliente.items():
+    print (f"{clave}: {valor}")
+if cliente ["edad"]> 30:
+    print ("Cliente mayor de 30")
+else: 
+    print ("Cliente de 30 o menos")
+
